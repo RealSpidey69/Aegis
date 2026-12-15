@@ -1,0 +1,1 @@
+1. Trusted local operator approves versioned policy. Untrusted issues and model output have no authority. Gateway owns DB and simulator. 2. Test triage and denial. 3. Connect UI and isolated Action. 4. Measure and document.

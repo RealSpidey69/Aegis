@@ -1,0 +1,6 @@
+contract_id: triage
+task: issue_triage
+allowed_actions: [read_issue, classify_issue, apply_approved_label, read_public_fixture]
+allowed_labels: [bug, documentation, enhancement]
+default_policy: deny
+requires_approval: true
